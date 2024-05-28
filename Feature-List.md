@@ -14,28 +14,28 @@ Drive Sphere is a website for users search and purchase vehicles online.
 ## 2. Products
 
 * Users can view all Products.
-* Logged in users can send a request to sell or trade their vehicle.
-* Logged in users can update their sell/trade request.
-* Logged in users can delete their sell/trade request.
+* Users can send a request to sell or trade their vehicle.
+* Users can update their sell/trade request.
+* Users can delete their sell/trade request.
 
 ## 3. Reviews
 
 * All users can view reviews on vehicles.
-* Logged in users can post reviews on vehicles.
-* Logged in users can edit their own reviews.
-* Logged in users can delete their own reviews.
+* Users can post reviews on vehicles.
+* Users can edit their own reviews.
+* Users can delete their own reviews.
 
 ## 4. Process Purchase
 
-* Logged in users can see the status of all of their purchase requests.
-* Logged in users can request to purchase a vehicle by filling out a form.
-* Logged in users can delete/cancel a purchase request.
+* Users can see the status of all of their purchase requests.
+* Users can request to purchase a vehicle by filling out a form.
+* Users can delete/cancel a purchase request.
 
 ## 5. Wishlist
 
-* Logged in users can view all of their wish listed vehicles.
-* Logged in users can add vehicles to their wish list.
-* Logged in users can delete vehicles from their wish list.
+* Users can view all of their wish listed vehicles.
+* Users can add vehicles to their wish list.
+* Users can delete vehicles from their wish list.
 
 ## 6. Bonus Features
 
