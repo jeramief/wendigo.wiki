@@ -35,6 +35,8 @@ Drive Sphere is a website for users search and purchase vehicles online.
 * Logged in users can add vehicles to their wish list.
 * Logged in users can delete vehicles from their wish list.
 
+**All Vehicles Must Be Valid**
+
 ## 6. Bonus Features
 
 Bonus: Search
