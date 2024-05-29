@@ -1,6 +1,6 @@
 # Database Schema
 
-![Screenshot 2024-05-28 235310](https://github.com/jeramief/DriveSphere/assets/109633173/43c88d25-bfc1-4e3b-b4b2-27b85d036c26)
+![image](https://github.com/jeramief/DriveSphere/assets/109633173/43c88d25-bfc1-4e3b-b4b2-27b85d036c26)
 
 ## `Users`
 
