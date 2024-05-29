@@ -70,62 +70,21 @@
 |-------------------|-----------|-----------------------|
 | id                | integer   | not null, primary key |
 | user_id           | integer   | not null, foreign key |
-| friends_expense_id| integer   | foreign key           |
-| group_expense_id  | integer   | foreign key           |
-| comment           | string    | not null, string(200) |
+| vehicle_id        | integer   | foreign key           |
+| user_name         | string    | not null, string(100) |
+| delivery_address  | string    | not null, string(200) |
 | created_at        | datetime  | not null              |
 | updated_at        | datetime  | not null              |
 
 
-## BONUS
+## `UserSellVehicle`
 
-![image](https://github.com/OrangeTabia/Python-Project/assets/131227932/9eb8aded-b63c-4bd6-87a8-6dd8427687b1)
-
-
-## `Groups`
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| creator_id  | integer   | not null, foreign key |
-| name        | string    | string(100), not null |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-
-## `Group Memberships`
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| group_id    | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-
-## `Group Expenses`
-
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| group_id    | integer   | not null, foreign key     |
-| description | string    | string(200), not null     |
-| amount      | integer   | not null                  |
-| settled     | boolean   | not null, default = False |
-| expense_date| date      | not null                  |
-| notes       | string    | string(200)               |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
-
-
-## `Group Expense Memberships`
-| column name      | data type | details                 |
-|------------------|-----------|-------------------------|
-| id               | integer   | not null, primary key   |
-| user_id          | integer   | not null, foreign key   |
-| group_expense_id | integer   | not null, foreign key   |
-| is_receiving     | boolean   | not null, default = True|
-| amount           | integer   | not null                |
-| created_at       | datetime  | not null                |
-| updated_at       | datetime  | not null                |
+| column name       | data type | details               |
+|-------------------|-----------|-----------------------|
+| id                | integer   | not null, primary key |
+| user_id           | integer   | not null, foreign key |
+| vehicle_id        | integer   | not null, foreign key |
+| offer_price       | integer   | default: 0            |
+| finalized         | boolean   | not null              |
+| created_at        | datetime  | not null              |
+| updated_at        | datetime  | not null              |
