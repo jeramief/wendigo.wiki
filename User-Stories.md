@@ -36,124 +36,131 @@
     * I can log out of my account and be redirected to the landing page.
       * So that I can easily log out to keep my information secure.
 
+## Vehicles for sell
 
-## Products
+### All Available Vehicles for Sell
 
-### Create Expense
+* As a logged in or logged out user, I want to be able to view a list of vehicles for sell.
+  * When I'm on the `/cars` page:
+    * I can view the 15 most recently added vehicles.
+      * And when clicked, I can see details of the vehicle.
 
-* As a logged in user, I want to be able to create a new expense.
-  * When I'm on the `/:userId` (with modal) page:
-    * I can add a new expense between a friend or a group.
-      * So that I can split expenses between my friend or group.
+### View Specific Vehicle for Sell
+* As a logged in or logged out user, I want to be able to view details for a specific vehicle for sell.
+  * When I'm on the `/cars/:id` page:
+    * I can view all available details for a vehicle.
 
-### Viewing Expenses
 
-* As a logged in user, I want to be able to view all of my pending and settled expenses.
-  * When I'm on the `/:userId/all` page:
-    * I can view the ten most recently pending or settled expenses.
-      * So that I can view my current and past expense history.
+## Reviews
 
-* As a logged in user, I want to be able to view all of my pending expenses.
-  * When I'm on the `/:userId/dashboard` or `/:userId/friends/:friendId` page:
-    * I can view the ten most recent unsettled expenses whether I owe someone or they owe me.
-      * So that I can view all my current unsettled expenses.
+### Create a Reviews
 
-* As a logged in user, I want to be able to view a specific expense and its associated friends, group, comments, notes, and amounts due.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` page:
-    * I can view the details of the expense, as well as the associated friends, group, comments, notes, and amounts due.
-      * So that I can see what I owe, what is owed to me, and have the ability to add comments to and edit the specified expenses (when expense is expanded).
+* As a logged in user, I want to be able to add at most 1 review to a vehicle.
+  * When I'm on the `/cars/:id` page:
+    * I can add a new review to a selected vehicle.
+      * So I can give my thoughts about the vehicle.
 
-### Updating Expense
+### Viewing Reviews
 
-* As a logged in user, I want to be able to edit my expenses by clicking an Edit button associated with the expense anywhere that expense appears.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (click for modal) pages:
+* As a logged in user, I want to be able to view all the reviews associated with a specific vehicle.
+  * When I'm on the `/cars/:id` page:
+    * I can view up to 5 reviews at a time on the selected vehicle.
+      * So that I can know other peoples experience with the same type of vehicle.
+
+### Updating Reviews
+
+* As a logged in user, I want to be able to edit my review by clicking on a pencil icon button associated with review beside the delete button.
+  * When I'm on the `/cars/:id` page:
+    * I can click the pencil icon button to make permanent changes to the review I posted.
+      * So that I can fix any errors in my review.
+
+### Deleting Reviews
+
+* As a logged in user, I want to be able to delete my comment that I created by clicking "Delete" associated with the comment.
+  * When I'm on the `/cars/:id` page:
+   * I can click "Delete" on the associated review to permanently delete my review.
+     * I will receive a confirmation modal asking if I am sure I want to delete the review.
+
+
+## Sell Vehicle
+
+### Request a sell or trade of a vehicle
+
+* As a logged in user, I want to be able to create a new sell or trade request.
+  * When I'm on the `/sell-my-car` page:
+    * I can add details about my vehicle.
+      * So that I can get an offer for my vehicle from the buyer.
+        * Then once I get the offer back, I can make a decision to trade my vehicle for another, sell my vehicle or decline the offer.
+
+### Viewing My Sold and Traded Vehicles
+
+* As a logged in user, I want to be able to view my sold, pending sell and traded vehicles history.
+  * When I'm on the `/history/sells` page:
+    * I can view my 5 most recently sold and traded vehicles as well as my pending sells.
+             
+* As a logged in user, I want to be able to view a specific vehicle's details traded, sold or pending sell.
+    * When I'm on the /sells/:id page:
+        * I can view all available information associated to the vehicle traded, sold or pending sell.
+
+### Updating Sell Request
+
+* As a logged in user, I want to be able to edit my sell request information by clicking an Edit button associated with the request.
+  * When I'm on the `/sells/:id` page:
     * I can click "Edit expense" to make permanent changes to any expense I am associated with.
-      * So that I can fix any errors in expenses I am associated with.
+      * So that I can fix any errors in my request form.
 
-### Deleting Expense
+### Deleting/canceling a sell request
 
-* As a logged in user, I want to be able to delete any expense I'm associated with by clicking a X button associated with the expense anywhere that expense appears.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` pages:
-   * I can click an X button associated with the expense to permanently delete that expense.
-     * I will receive a confirmation modal asking if I am sure I want to delete the expense.
-       * So if the expense was a mistake I don't have to pay it.
-
-
-## Comments
-
-### Create a Comment
-
-* As a logged in user associated to an expense, I want to be able to add comments to that expense.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` page:
-    * I can add a new comment to a selected (dropdown appears) expense.
-      * So I can give my thoughts to others involved with the selected expense.
-
-### Viewing Comments
-
-* As a logged in user, I want to be able to view all the comments associated with a selected expense.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` page:
-    * I can view up to 5 comments at a time on the selected details dropdown
-      * So that I can know the thoughts and ideas of everyone involved with the expense.
-
-### Updating Comments
-
-* As a logged in user, I want to be able to edit my comments by clicking on a pencil icon button associated with comment under the delete button.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` pages:
-    * I can click the pencil icon button to make permanent changes to any comment I posted.
-      * So that I can fix any errors in my comments.
-
-### Deleting Comments
-
-* As a logged in user, I want to be able to delete any comment I created by clicking a X button associated with the comment.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` pages:
-   * I can click an X button associated with the comment to permanently delete that comment.
-     * I will receive a confirmation modal asking if I am sure I want to delete the comment.
-       * So if I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to cancel any pending sell request I'm associated with by clicking a delete button associated with the sell.
+  * When I'm on the `/sells/:id` page:
+   * I can click "Delete" to permanently cancel a pending request.
+     * I will receive a confirmation modal asking if I am sure I want to delete the transaction.
 
 
-## Payments
+## Purchase Vehicle
 
-### Create a payment
+### Send Purchase Request
 
-* As a logged in user, I want to be able settle my expenses.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a modal) page:
-    * I can pay expenses between a friend or a group, now or set for a future date.
-      * So that I can pay off the friends I owe money to.
+* As a logged in user, I want to be able purchase a vehicle.
+  * When I'm on the `/purchase` page:
+    * I can fill out a form to purchase a vehicle.
+      * Form takes in name, address, etc...
 
-### Viewing Payments
+### Viewing Purchases
 
-* As a logged in user, I want to be able to view all of my past payments.
-  * When I'm on the `/:userId/friends/:friendId` page:
-    * I can view the ten most recently settled payments.
-      * So that I can view all my past payments and payments sent to me.
+* As a logged in user, I want to be able to view all of my past purchases.
+  * When I'm on the `/history/purchases` page:
+    * I can view the ten most recently bought vehicles.
+
+### Update Purchases
+
+* As a logged in user, I want to be able to update purchase information
+  * When I'm on the `/purchases/:id` page:
+    * I can update information used for purchase (name, address, etc...) in case I choose the wrong delivery address or other reason.
+
+### Delete/cancel Purchases
+
+* As a logged in user, I am able to cancel or delete a purchase request.
+  * When I'm on the `/purchases/:id` page:
+    * If I change my mind I can cancel a purchase and continue looking elsewhere.
 
 
-## Friends
+## Vehicle Wishlist
 
-### Add a Friend
+### Add a Vehicle to Wishlist
 
-* As a logged in user, I want to be able to add friends to my account.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a modal) page:
-    * I can click the Invite Friends button, or add button on the Friends headliner.
-      * I can add a friend to my friends list by entering their email.
-       * So that All my friends and I can split expenses fairly.
+* As a logged in user, I want to be able to add a vehicle to my wishlist.
+  * When I'm on the `/cars` or /cars/:id:
+    * I can add a vehicle to my wishlist by pressing the "Wishlist" toggle button.
 
-### View Friends
+### Viewing My Wishlist
 
-* As a logged in user, I want to be able to view all of my friends names in a list.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` page:
-    * I can view all my friends names with a scroll bar.
-      * So that I can see a list of all my friends.
+* As a logged in user, I can view all the vehicles added to my wishlist.
+  * When I'm on the `/wishlist` page:
+    * I can view the 10 most recently added vehicles to my wishlist.
 
-* As a logged in user, I want to be able to view the details of expenses between each of my friends individually.
-  * When I'm on the `/:userId/friends/:friendId` page:
-    * I can view all expenses between me and my selected friend.
-      * So I can see if either of us owe each other any money.
+### Remove From Wishlist
 
-### Delete Friends
-
-* As a logged in user, I want to be able to delete any any friend by clicking a X button next to their name.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a model) pages:
-   * I can click an X button associated with my friend to permanently delete that friend.
-     * I will receive a confirmation modal asking if I am sure I want to delete my friend.
-       * So if my friend never paid me, I no longer have to talk to them.
+* As a logged in user, I want to be able to remove a vehicle from my wishlist.
+  * When I'm on the `/wishlist`, `/cars` or /cars/:id:
+   * I can click the "Wishlist" toggle button to remove from my wishlist.
