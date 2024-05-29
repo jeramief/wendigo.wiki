@@ -7,58 +7,64 @@
 | column name   | data type | details                          |
 |---------------|-----------|----------------------------------|
 | id            | integer   | not null, primary key            |
-| name          | string    | string(100), not null            |
+| first_name    | string    | string(50), not null             |
+| last_name     | string    | string(50), not null             |
 | email         | string    | string(50), not null, unique     |
-| password      | string    | string(255), not null             |
-| profile_image | string    | string(1000), not null           |
+| state         | string    | string(2), not null              |
+| password      | string    | string(255), not null            |
 | created_at    | datetime  | not null                         |
 | updated_at    | datetime  | not null                         |
 
 
-## `Friends`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| friend_id   | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-* many-to-many join table between Users
-
-
-## `Friends Expenses`
-
-| column name | data type | details                  |
-|-------------|-----------|--------------------------|
-| id          | integer   | not null, primary key    |
-| payer_id    | integer   | not null, foreign key    |
-| receiver_id | integer   | not null, foreign key    |
-| description | string    | string(1000), not null   |
-| amount      | integer   | not null                 |
-| expense_date| date      | not null                 |
-| settled     | boolean   | not null, default = False|
-| notes       | string    | string(200)              |
-| created_at  | datetime  | not null                 |
-| updated_at  | datetime  | not null                 |
-
-* payer_id owes the money 
-
-## `Expense Payments`
-
-| column name       | data type | details               |
-|-------------------|-----------|-----------------------|
-| id                | integer   | not null, primary key |
-| user_id           | integer   | not null, foreign key |
-| friends_expense_id| integer   | foreign key           |
-| group_expense_id  | integer   | foreign key           |
-| amount            | integer   | not null              |
-| payment_date      | date      | not null              |
-| created_at        | datetime  | not null              |
-| updated_at        | datetime  | not null              |
+## `Vehicle`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| sold         | boolean   | not null              |
+| for_sell     | boolean   | not null              |
+| make         | string    | string(20), not null  |
+| model        | string    | string(20), not null  |
+| trim         | string    | string(20), not null  |
+| price        | integer   | not null              |
+| mpg          | integer   | not null              |
+| transmission | string    | string(20), not null  |
+| engine       | string    | string(20), not null  |
+| fuel         | string    | string(20), not null  |
+| drivetrain   | string    | string(20), not null  |
+| color        | string    | string(50), not null  |
+| vin          | string    | string(17), not null  |
+| image        | string    | string(100), not null |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |
 
 
-## `Comments`
+## `Review`
+
+| column name    | data type | details                  |
+|----------------|-----------|--------------------------|
+| id             | integer   | not null, primary key    |
+| user_id        | integer   | not null, foreign key    |
+| vehicle_id     | integer   | not null, foreign key    |
+| vehicle        | string    | string(100), not null    |
+| comment        | string    | string(100), not null    |
+| verified_owner | boolean   | not null                 |
+| user_state     | string    | string(2), not null      |
+| created_at     | datetime  | not null                 |
+| updated_at     | datetime  | not null                 |
+
+
+## `Wishlist`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| user_id      | integer   | not null, foreign key |
+| vehicle_id   | integer   | not null, foreign key |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |
+
+
+## `PurchaseInformation`
 
 | column name       | data type | details               |
 |-------------------|-----------|-----------------------|
