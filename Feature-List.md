@@ -11,7 +11,7 @@ Wendigo is a website for users search purchase and sell vehicles online.
 * Users can't use certain features without logging in (like selling their car or leave a review).
 * Logged in users are directed to the list of available vehicles for sell.
 
-## 2. User can sell there vehicle to Wendigo
+## 2. User can sell their vehicle to Wendigo
 
 * Users can view all of their sold and in process vehicles.
 * Users can send a request to sell or trade their vehicle.
